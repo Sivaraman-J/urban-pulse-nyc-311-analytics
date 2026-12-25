@@ -266,6 +266,58 @@ The geographic page aggregates requests by grid cell for responsive visualizatio
 - IQR screening identifies 9,868 durations (13.64% of valid durations) above approximately 50.91 hours.
 - HEAT/HOT WATER and UNSANITARY CONDITION combine substantial volumes with relatively long recorded median durations and are reasonable categories for further investigation.
 
+### 11.1 Operational Recommendations
+
+- **Complaint prioritization:** Investigate HEAT/HOT WATER
+  and UNSANITARY CONDITION complaints because of their
+  combination of substantial request volumes and longer
+  recorded resolution durations.
+
+- **Agency workload planning:** Review resource allocation
+  and request-handling capacity within NYPD and HPD,
+  which collectively account for 70.82% of requests
+  in the analyzed snapshot.
+
+- **Borough-level investigation:** Examine the factors
+  contributing to differences in recorded closure rates
+  between Queens and the Bronx, considering complaint
+  mix and request age before drawing performance conclusions.
+
+- **Long-duration request monitoring:** Establish a review
+  mechanism for requests with recorded resolution durations
+  exceeding 72 hours and investigate recurring causes
+  of extended processing times.
+
+- **Temporal resource planning:** Use weekday and hourly
+  request patterns to support staffing discussions.
+  Validate these patterns using a longer observation period
+  before implementing operational changes.
+
+- **Geographic planning:** Use complaint concentration maps
+  to identify locations requiring further investigation.
+  Incorporate population and area normalization before
+  comparing underlying complaint prevalence.
+
+### 11.2 Conclusion
+
+Urban Pulse demonstrates an end-to-end civic analytics
+solution integrating API-based data acquisition, Python
+data preparation, statistical analysis, validated MySQL
+storage, SQL investigations and interactive Streamlit
+visualization.
+
+The project successfully transformed 100,000 raw service
+requests into 99,926 validated analytical records and
+demonstrated reproducibility through independent
+pipeline replay and database validation.
+
+The analytical findings provide a foundation for
+understanding complaint demand, recorded resolution
+patterns, agency workload and geographic concentration.
+They support further operational investigation while
+recognizing the limitations of a short, row-limited
+observational dataset.
+
 ## 12. Limitations and responsible interpretation
 
 - The extraction is row-limited, covers only a portion of November 2026 and includes partial dates. Weekday comparisons are affected by unequal calendar coverage; a single month cannot establish seasonality.
