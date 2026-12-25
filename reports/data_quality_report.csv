@@ -1,0 +1,16 @@
+Validation,Result
+Raw Dataset Records,100000.0
+Rejected Invalid Date Records,73.0
+Additional Rows Removed After Rejection,1.0
+Final Cleaned Records,99926.0
+Final Dataset Columns,33.0
+Missing Unique Identifiers,0.0
+Duplicate Identifiers,0.0
+Invalid Date Order Records,0.0
+Closed Requests,72326.0
+Open Requests,27600.0
+Valid Resolution Durations,72326.0
+Missing Resolution Durations,27600.0
+Records with Coordinates,98378.0
+Records without Coordinates,1548.0
+Data Retention Percentage,99.93

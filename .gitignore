@@ -1,0 +1,38 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Database credentials
+.env
+.env.*
+!.env.example
+env.example
+
+# Raw datasets and test extracts
+data/raw/*.csv
+data/raw/refresh/
+
+# Processed datasets
+data/processed/*.csv
+data/processed/refresh/
+data/processed/replay_original/
+
+# Retain data dictionaries
+!data/processed/nyc311_data_dictionary.csv
+!data/processed/nyc311_data_dictionary_final.csv
+
+# Generated logs
+logs/
+
+# VS Code settings
+.vscode/
+
+# Original course project brief
+URBANPULSE_NYC*.pdf

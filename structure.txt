@@ -1,0 +1,32 @@
+Folder PATH listing
+Volume serial number is 000000E1 2ABA:99A9
+D:.
+|   app.py
+|   requirements.txt
+|   structure.txt
+|   .env
+|   .gitignore
+|   
+|   |   pyvenv.cfg
+|                   
++---data
+|   +---processed
+|   |       nyc311_analytical_100k.csv
+|   |       nyc311_cleaned_100k.csv
+|   |       nyc311_data_dictionary.csv
+|   |       nyc311_rejected_records.csv
+|   |       
+|   \---raw
+|           nyc311_100k_metadata.json
+|           nyc311_raw_100k.csv
+|           
++---logs
++---reports
++---sql
++---src
+\---notebooks
+        01_api_inspection.ipynb
+        02_data_cleaning.ipynb
+        03_statistical_analysis.ipynb
+        04_mysql_storage_sql_analytics.ipynb
+        
